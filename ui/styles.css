@@ -1,0 +1,13 @@
+.main {
+    background-color: #0E1117;
+    color: white;
+}
+
+.stChatMessage {
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.stButton button {
+    border-radius: 10px;
+}
